@@ -1,0 +1,186 @@
+/* ================= RESET ================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  cursor: none;
+}
+
+body {
+  font-family: "Cinzel", serif;
+  background: #050505;
+  color: #eee;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+/* ================= BACKGROUND ================= */
+.background {
+  position: fixed;
+  inset: 0;
+  background:
+    radial-gradient(circle at top, #111, #050505 70%);
+  z-index: -1;
+}
+
+/* ================= APP ================= */
+.app {
+  min-height: 100vh;
+  padding: 40px 20px;
+}
+
+/* ================= HERO ================= */
+.hero {
+  min-height: 100vh;
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 20px;
+}
+
+.hero.active {
+  display: flex;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  letter-spacing: 2px;
+}
+
+.subtitle {
+  opacity: 0.7;
+  font-size: 0.95rem;
+}
+
+/* Goblet */
+.goblet {
+  width: 160px;
+  margin: 20px 0;
+  animation: float 4s ease-in-out infinite;
+}
+
+@keyframes float {
+  50% { transform: translateY(-10px); }
+}
+
+/* ================= BUTTON ================= */
+button {
+  padding: 14px 36px;
+  background: transparent;
+  border: 1px solid #c9a227;
+  color: #c9a227;
+  font-size: 1rem;
+  border-radius: 40px;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background: #c9a227;
+  color: #000;
+  box-shadow: 0 0 20px rgba(201,162,39,0.6);
+}
+
+/* ================= RESULT ================= */
+.result {
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  gap: 30px;
+  padding-top: 80px;
+}
+
+.result.active {
+  display: flex;
+}
+
+#championCard {
+  max-width: 360px;
+  width: 100%;
+  background: rgba(0,0,0,0.7);
+  padding: 30px;
+  border-radius: 16px;
+  text-align: center;
+  animation: fadeUp 0.6s ease forwards;
+}
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+#championCard img {
+  width: 200px;
+  margin: 20px 0;
+  border-radius: 12px;
+}
+
+.house {
+  font-weight: bold;
+}
+
+.house.Gryffindor { color: #ae0001; }
+.house.Slytherin { color: #2a623d; }
+.house.Ravenclaw { color: #222f5b; }
+.house.Hufflepuff { color: #f0c75e; }
+
+/* ================= LOADING ================= */
+.loading {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.9);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.loading.hidden {
+  display: none;
+}
+
+.loader {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+  color: #c9a227;
+}
+
+.orb {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  background: radial-gradient(circle, #ffd966, #c9a227);
+  box-shadow: 0 0 40px rgba(201,162,39,0.7);
+  animation: pulse 1.4s infinite ease-in-out;
+}
+
+@keyframes pulse {
+  50% { transform: scale(1.15); }
+}
+
+/* ================= CURSOR ================= */
+.cursor {
+  position: fixed;
+  width: 8px;
+  height: 8px;
+  background: rgba(201,162,39,0.9);
+  border-radius: 50%;
+  box-shadow: 0 0 12px rgba(201,162,39,0.8);
+  pointer-events: none;
+  transform: translate(-50%, -50%);
+}
+
+
+.side {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+    width: 2008px;             /* adjust as needed */
+  opacity: 0.35;
+  transform: translate(-50%, -50%);
+  z-index: -1;
+  pointer-events: none;
+}

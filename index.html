@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>The Goblet of Fire</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Custom Cursor -->
+  <div class="cursor"></div>
+
+  <!-- Background -->
+  <div class="background">
+        <img src="https://s3.amazonaws.com/thumbnails.thecrimson.com/photos/2015/09/14/201844_1308189.jpg.1000x1500_q95_crop-smart_upscale.jpg" class="side" alt="hello">
+
+  </div>
+
+  <main class="app">
+
+    <!-- HERO / SUMMON -->
+    <section id="hero" class="hero active">
+      <h1>The Goblet of Fire</h1>
+      <p class="subtitle">Touch the Goblet to reveal a Champion</p>
+
+      <img
+        class="goblet"
+        src="./ChatGPT Image Jan 12, 2026, 02_56_29 PM.png"
+        alt="Goblet of Fire"
+      />
+
+      <button id="gobletBtn">Touch the Goblet</button>
+    </section>
+
+    <!-- RESULT -->
+    <section id="result" class="result">
+      <div id="championCard"></div>
+      <button id="againBtn">Summon Another Champion</button>
+    </section>
+
+  </main>
+
+  <!-- Loading Overlay -->
+  <div id="loadingOverlay" class="loading hidden">
+    <div class="loader">
+      <div class="orb"></div>
+      <span>Summoning Champion</span>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
